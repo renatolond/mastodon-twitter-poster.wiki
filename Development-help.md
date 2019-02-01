@@ -2,7 +2,6 @@ This page is intended to be a high-level explanation of the crossposter to help 
 
 The crossposter is divided in two entities:
 - The rails application: The rails application is responsible for the frontend to connect accounts and set the configurations on how to crosspost.
-- The crossposting daemon: Checks for users that haven't been checked for longer than the defined interval, and fires a background job for them.
 - The sidekiq process: Process jobs, such as
   * check for users that haven't been checked for longer than the defined interval, and fires a job for them
   * checks twitter and mastodon for new posts and crossposts as necessary
